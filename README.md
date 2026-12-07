@@ -1,13 +1,11 @@
 # **Python_Programs**
-Python-Programming-Beginner-to-Advanced/
-│
-├── README.md
-│
-├── 00-Python-Introduction/
-│   ├── 01-Hello-World.py
-│   ├── 02-Print-Statements.py
-│   ├── 03-Input-Output.py
-│   └── 04-Basic-Programming-Exercises.py
+**Python-Programming-Beginner-to-Advanced/**
+
+**00-Python-Introduction/**
+01-Hello-World.py
+02-Print-Statements.py
+03-Input-Output.py
+04-Basic-Programming-Exercises.py
 │
 ├── 01-Variables-and-Data-Types/
 │   ├── 01-Variable-Programs/
