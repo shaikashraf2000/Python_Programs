@@ -1,7 +1,7 @@
 # **Python_Programs**
 **Python-Programming-Beginner-to-Advanced/**
 
-**00-Python-Introduction/**
+**00-Python-Introduction**
 01-Hello-World.py
 02-Print-Statements.py
 03-Input-Output.py
